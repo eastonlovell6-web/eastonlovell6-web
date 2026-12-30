@@ -20,8 +20,6 @@ behind a fail-closed tool guard, because the agents read untrusted text all day.
 - **[Wing](https://github.com/eastonlovell6-web/WingDatingApp)**: a dating app where two people
   only match if a mutual friend introduces them. Rules like silent rejection came out of user
   interviews. *(in progress)*
-- **[Stock-Report](https://github.com/eastonlovell6-web/Stock-Report)**: a daily market newsletter
-  to my inbox: overall market, what people are talking about, and how my holdings are doing.
 - **[personal-budgeting-app](https://github.com/eastonlovell6-web/personal-budgeting-app)**: a
   budgeting app on Plaid that connects to my own accounts.
 - **[Naymly](https://github.com/eastonlovell6-web/Naymly-App)**: an app for remembering names
