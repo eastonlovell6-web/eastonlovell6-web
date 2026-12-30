@@ -15,6 +15,11 @@ silent no-op runs, and pipelines that succeed with zero output (and says which s
 behind a fail-closed tool guard, because the agents read untrusted text all day. Python,
 171 tests, CI.
 
+**[linkedin-mcp-server](https://github.com/eastonlovell6-web/linkedin-mcp-server)**: my fork of an
+open-source server that connects AI assistants to LinkedIn. I added structured inbox and thread
+reading, support for LinkedIn's redesigned messaging page (with delivery checks), and more reliable
+connection requests. Python, with browser tests against sample page layouts.
+
 ## Side projects
 
 - **[Wing](https://github.com/eastonlovell6-web/WingDatingApp)**: a dating app where two people
